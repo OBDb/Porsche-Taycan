@@ -63,10 +63,10 @@ test_cases:
 - expected_values:
     TAYCAN_ODO: 59632
   response: |-
-    77E100D6202BD006AFA
-    77E21F7120900E8F000
-- expected_values:
-    TAYCAN_ODO: 59632
-  response: |-
     77E100D6202BD006AFB
     77E2105510900E8F000
+- expected_values:
+    TAYCAN_ODO: 59648
+  response: |-
+    77E100D6202BD006AFB
+    77E2133910900E90000
