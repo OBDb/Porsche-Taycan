@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     TAYCAN_HVBAT_V_181B: 789.2
   response: 7ED0562181B1ED4
+- expected_values:
+    TAYCAN_HVBAT_V_181B: 828.9
+  response: 7ED0562181B2061
+- expected_values:
+    TAYCAN_HVBAT_V_181B: 829
+  response: 7ED0562181B2062

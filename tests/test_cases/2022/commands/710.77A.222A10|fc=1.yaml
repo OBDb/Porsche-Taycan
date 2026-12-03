@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     TAYCAN_BAT_V_AT_REST: 14
   response: 77A04622A1032
+- expected_values:
+    TAYCAN_BAT_V_AT_REST: 14.2
+  response: 77A04622A1034

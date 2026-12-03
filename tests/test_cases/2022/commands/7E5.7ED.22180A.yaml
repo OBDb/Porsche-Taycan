@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     TAYCAN_HVBAT_V_180A: 789.8
   response: 7ED0562180A1EDA
+- expected_values:
+    TAYCAN_HVBAT_V_180A: 827.6
+  response: 7ED0562180A2054
+- expected_values:
+    TAYCAN_HVBAT_V_180A: 827.7
+  response: 7ED0562180A2055
+- expected_values:
+    TAYCAN_HVBAT_V_180A: 827.8
+  response: 7ED0562180A2056

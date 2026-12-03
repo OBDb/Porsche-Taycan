@@ -1,6 +1,11 @@
 command_id: 70B.775.2218A0|fc=1
 test_cases:
 - expected_values:
+    TAYCAN_TP_SET_FR: 2.3
+  response: |-
+    775100C6218A02285FE
+    775211E22FFA75CFFAA
+- expected_values:
     TAYCAN_TP_FR: 2.7
     TAYCAN_TP_SET_FR: 2.7
     TAYCAN_TT_FR: 27
@@ -14,11 +19,6 @@ test_cases:
   response: |-
     775100C6218A022C03F
     775211C20724F6CFFAA
-- expected_values:
-    TAYCAN_TP_SET_FR: 2.7
-  response: |-
-    775100C6218A022C03F
-    775211C20FFA76CFFAA
 - expected_values:
     TAYCAN_TP_FR: 2.05
     TAYCAN_TP_SET_FR: 2.3
@@ -40,8 +40,3 @@ test_cases:
   response: |-
     775100C6218A022EEE4
     775210521603D5CFFAA
-- expected_values:
-    TAYCAN_TP_SET_FR: 2.3
-  response: |-
-    775100C6218A022EEE4
-    775210521FFA75CFFAA

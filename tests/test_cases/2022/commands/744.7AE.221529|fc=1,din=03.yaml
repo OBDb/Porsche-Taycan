@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     TAYCAN_CHRGR_PRX_V_CONN_B: 4609
   response: 7AE056215291201
+- expected_values:
+    TAYCAN_CHRGR_PRX_V_CONN_B: 4611
+  response: 7AE056215291203
+- expected_values:
+    TAYCAN_CHRGR_PRX_V_CONN_B: 4616
+  response: 7AE056215291208
