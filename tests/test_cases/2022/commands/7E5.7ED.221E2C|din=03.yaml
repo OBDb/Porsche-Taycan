@@ -18,5 +18,5 @@ test_cases:
   response: 7ED05621E2C48A6
 - expected_values:
     TAYCAN_BMS_CELL_SOC_MAX: 97
-    TAYCAN_BMS_CELL_SOC_MAX_IDX: 85
-  response: 7ED05621E2C6155
+    TAYCAN_BMS_CELL_SOC_MAX_IDX: 43
+  response: 7ED05621E2C612B

@@ -10,5 +10,5 @@ test_cases:
     TAYCAN_CLR_DIST: 6656
   response: 7E80562F4311A00
 - expected_values:
-    TAYCAN_CLR_DIST: 9981
-  response: 7E80562F43126FD
+    TAYCAN_CLR_DIST: 11108
+  response: 7E80562F4312B64

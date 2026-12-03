@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TAYCAN_SSB_SENSOR_T: 15
   response: 77A04622A0A37
+- expected_values:
+    TAYCAN_SSB_SENSOR_T: 25
+  response: 77A04622A0A41

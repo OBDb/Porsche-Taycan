@@ -7,5 +7,8 @@ test_cases:
     TAYCAN_SSB_T: 16
   response: 77A04622A0B38
 - expected_values:
+    TAYCAN_SSB_T: 26
+  response: 77A04622A0B42
+- expected_values:
     TAYCAN_SSB_T: 28
   response: 77A04622A0B44

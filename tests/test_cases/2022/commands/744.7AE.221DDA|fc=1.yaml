@@ -10,3 +10,8 @@ test_cases:
   response: |-
     7AE1008621DDA0200FF
     7AE2102EE5555555555
+- expected_values:
+    TAYCAN_OBC_T_A: -55
+  response: |-
+    7AE1008621DDAC00000
+    7AE2102EEAAAAAAAAAA
