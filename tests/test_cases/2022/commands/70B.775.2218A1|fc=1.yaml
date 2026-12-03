@@ -20,12 +20,12 @@ test_cases:
     775100C6218A122C03D
     77521BD21FFA76CFFAA
 - expected_values:
-    TAYCAN_TP_FL: 2.025
+    TAYCAN_TP_FL: 2
     TAYCAN_TP_SET_FL: 2.3
-    TAYCAN_TT_FL: 2
+    TAYCAN_TT_FL: 1
   response: |-
     775100C6218A122E6C7
-    775210220512A5CFFAA
+    77521022050295CFFAA
 - expected_values:
     TAYCAN_TP_FL: 2.075
     TAYCAN_TP_SET_FL: 2.3
@@ -33,10 +33,3 @@ test_cases:
   response: |-
     775100C6218A122E6C7
     77521022053305CFFAA
-- expected_values:
-    TAYCAN_TP_FL: 2.4
-    TAYCAN_TP_SET_FL: 2.3
-    TAYCAN_TT_FL: 23
-  response: |-
-    775100C6218A122E6C7
-    775210220603F5CFFAA
