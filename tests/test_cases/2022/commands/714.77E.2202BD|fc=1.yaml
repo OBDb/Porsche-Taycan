@@ -70,3 +70,8 @@ test_cases:
   response: |-
     77E100D6202BD006B07
     77E210D5804019AFE00
+- expected_values:
+    TAYCAN_ODO: 60192
+  response: |-
+    77E100D6202BD006B0D
+    77E2106F91C00EB2000
