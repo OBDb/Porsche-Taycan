@@ -175,7 +175,7 @@
 { "hdr": "71E", "rax": "788", "fcm1": true, "din": "03", "cmd": {"22": "F105"}, "freq": 1, "dbgfilter": { "years": [2023], "from": 2026 },
   "signals": [
     {"id": "TAYCAN_DIFF_MOTOR_T",  "path": "Engine", "fmt": {           "len": 8, "max": 460, "min": -50, "mul": 2, "add": -50, "unit": "celsius" }, "name": "Motor temperature"},
-    {"id": "TAYCAN_DIFF_OIL_T",    "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 460, "min": -50, "mul": 2, "add": -50, "unit": "celsius" }, "name": "Oil temperature"},
+    {"id": "TAYCAN_DIFF_OIL_T",    "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 460, "min": -50, "mul": 2, "add": -50, "unit": "celsius" }, "name": "Oil temperature",    "suggestedMetric": "engineOilTemperature"},
     {"id": "TAYCAN_DIFF_CLUTCH_T", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 460, "min": -50, "mul": 2, "add": -50, "unit": "celsius" }, "name": "Clutch temperature"}
   ]},
 { "hdr": "742", "rax": "7AC", "fcm1": true, "cmd": {"22": "2609"}, "freq": 1, "dbgfilter": { "from": 2026 },
