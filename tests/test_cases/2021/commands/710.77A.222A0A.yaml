@@ -1,0 +1,8 @@
+command_id: 710.77A.222A0A
+test_cases:
+- expected_values:
+    TAYCAN_SSB_SENSOR_T: 0
+  response: 77A04622A0A28
+- expected_values:
+    TAYCAN_SSB_SENSOR_T: 1
+  response: 77A04622A0A29

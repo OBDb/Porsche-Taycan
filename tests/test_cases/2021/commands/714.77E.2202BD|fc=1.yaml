@@ -1,0 +1,27 @@
+command_id: 714.77E.2202BD|fc=1
+test_cases:
+- expected_values:
+    TAYCAN_ODO: 63596
+  response: |-
+    77E100D6202BD006B15
+    77E21461DD400F86C00
+- expected_values:
+    TAYCAN_ODO: 63596
+  response: |-
+    77E100D6202BD006B15
+    77E214640D400F86C00
+- expected_values:
+    TAYCAN_ODO: 63596
+  response: |-
+    77E100D6202BD006B15
+    77E214661D400F86C00
+- expected_values:
+    TAYCAN_ODO: 63596
+  response: |-
+    77E100D6202BD006B15
+    77E214683D400F86C00
+- expected_values:
+    TAYCAN_ODO: 63596
+  response: |-
+    77E100D6202BD006B15
+    77E2146A2D400F86C00

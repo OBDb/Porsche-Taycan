@@ -1,0 +1,17 @@
+command_id: 7E5.7ED.221818
+test_cases:
+- expected_values:
+    TAYCAN_HVBAT_V_1818: 599.6
+  response: 7ED05621818176C
+- expected_values:
+    TAYCAN_HVBAT_V_1818: 599.8
+  response: 7ED05621818176E
+- expected_values:
+    TAYCAN_HVBAT_V_1818: 600.5
+  response: 7ED056218181775
+- expected_values:
+    TAYCAN_HVBAT_V_1818: 600.8
+  response: 7ED056218181778
+- expected_values:
+    TAYCAN_HVBAT_V_1818: 603.2
+  response: 7ED056218181790

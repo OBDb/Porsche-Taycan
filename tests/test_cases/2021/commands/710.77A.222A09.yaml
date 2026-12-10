@@ -1,0 +1,11 @@
+command_id: 710.77A.222A09
+test_cases:
+- expected_values:
+    TAYCAN_SSB_C: 13.63
+  response: 77A07622A090000353E
+- expected_values:
+    TAYCAN_SSB_C: 15.546
+  response: 77A07622A0900003CBA
+- expected_values:
+    TAYCAN_SSB_C: 25.718
+  response: 77A07622A0900006476
