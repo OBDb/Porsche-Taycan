@@ -1,0 +1,11 @@
+command_id: 746.7B0.22260C|fc=1
+test_cases:
+- expected_values:
+    TAYCAN_FL_DEFL_T: 0
+  response: 7B00562260C0016
+- expected_values:
+    TAYCAN_FL_DEFL_T: 0
+  response: 7B00562260C0031
+- expected_values:
+    TAYCAN_FL_DEFL_T: 0
+  response: 7B00562260C008E

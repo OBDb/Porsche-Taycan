@@ -1,0 +1,14 @@
+command_id: 7E5.7ED.221E19
+test_cases:
+- expected_values:
+    TAYCAN_HV_ISO_NEG_SYS: 4750
+  response: 7ED06621E1901DB04
+- expected_values:
+    TAYCAN_HV_ISO_NEG_SYS: 4770
+  response: 7ED06621E1901DD04
+- expected_values:
+    TAYCAN_HV_ISO_NEG_SYS: 4820
+  response: 7ED06621E1901E204
+- expected_values:
+    TAYCAN_HV_ISO_NEG_SYS: 4920
+  response: 7ED06621E1901EC04

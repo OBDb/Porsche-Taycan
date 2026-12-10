@@ -1,0 +1,17 @@
+command_id: 7E5.7ED.221E17
+test_cases:
+- expected_values:
+    TAYCAN_HV_ISO_POS_SYS: 4420
+  response: 7ED06621E1701BA04
+- expected_values:
+    TAYCAN_HV_ISO_POS_SYS: 4560
+  response: 7ED06621E1701C804
+- expected_values:
+    TAYCAN_HV_ISO_POS_SYS: 4610
+  response: 7ED06621E1701CD04
+- expected_values:
+    TAYCAN_HV_ISO_POS_SYS: 4660
+  response: 7ED06621E1701D204
+- expected_values:
+    TAYCAN_HV_ISO_POS_SYS: 4760
+  response: 7ED06621E1701DC04

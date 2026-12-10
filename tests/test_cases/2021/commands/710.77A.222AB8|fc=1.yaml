@@ -1,0 +1,22 @@
+command_id: 710.77A.222AB8|fc=1
+test_cases:
+- expected_values:
+    TAYCAN_HVBAT_E_CONTENT: 17.675
+  response: |-
+    77A100B622AB8000002
+    77A21C300000000AAAA
+- expected_values:
+    TAYCAN_HVBAT_E_CONTENT: 17.775
+  response: |-
+    77A100B622AB8000002
+    77A21C700000000AAAA
+- expected_values:
+    TAYCAN_HVBAT_E_CONTENT: 17.9
+  response: |-
+    77A100B622AB8000002
+    77A21CC00000000AAAA
+- expected_values:
+    TAYCAN_HVBAT_E_CONTENT: 18
+  response: |-
+    77A100B622AB8000002
+    77A21D000000000AAAA
