@@ -66,12 +66,12 @@ test_cases:
     77E100D6202BD006B02
     77E21C98E0F00E96800
 - expected_values:
-    TAYCAN_ODO: 105214
-  response: |-
-    77E100D6202BD006B07
-    77E210D5804019AFE00
-- expected_values:
     TAYCAN_ODO: 60368
   response: |-
     77E100D6202BD006B17
     77E2117302100EBD000
+- expected_values:
+    TAYCAN_ODO: 106983
+  response: |-
+    77E100D6202BD006B18
+    77E21F1692401A1E700
