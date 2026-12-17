@@ -8,6 +8,13 @@ test_cases:
     77A1008622A538301FD
     77A2102EFAAAAAAAAAA
 - expected_values:
+    TAYCAN_DCDC_I: 14
+    TAYCAN_DCDC_I_RSV: 225
+    TAYCAN_DCDC_V_LOW: 13.1
+  response: |-
+    77A1008622A5383020D
+    77A2102E0AAAAAAAAAA
+- expected_values:
     TAYCAN_DCDC_I: 0
     TAYCAN_DCDC_I_RSV: 0
     TAYCAN_DCDC_V_LOW: 13.2
@@ -21,13 +28,6 @@ test_cases:
   response: |-
     77A1008622A53840200
     77A2102EDAAAAAAAAAA
-- expected_values:
-    TAYCAN_DCDC_I: 14
-    TAYCAN_DCDC_I_RSV: 225
-    TAYCAN_DCDC_V_LOW: 13.2
-  response: |-
-    77A1008622A5384020D
-    77A2102E0AAAAAAAAAA
 - expected_values:
     TAYCAN_DCDC_I: 148
     TAYCAN_DCDC_I_RSV: 90
