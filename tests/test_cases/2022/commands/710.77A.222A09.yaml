@@ -11,7 +11,7 @@ test_cases:
   response: 77A07622A09FFFEDCD4
 - expected_values:
     TAYCAN_SSB_C: 0
-  response: 77A07622A09FFFF1E9C
+  response: 77A07622A09FFFF156E
 - expected_values:
     TAYCAN_SSB_C: 0
   response: 77A07622A09FFFFFF03
