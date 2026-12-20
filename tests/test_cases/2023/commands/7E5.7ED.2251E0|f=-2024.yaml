@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TAYCAN_HVBAT_SOH: 93.345
   response: 7ED056251E03A31
+- expected_values:
+    TAYCAN_HVBAT_SOH: 95.377
+  response: 7ED056251E03A41

@@ -1,6 +1,31 @@
 command_id: 744.7AE.224965|fc=1
 test_cases:
 - expected_values:
+    TAYCAN_HVBAT_KWH: 40
+  response: |-
+    7AE100D62496503207F
+    7AE21E301159203F275
+- expected_values:
+    TAYCAN_HVBAT_KWH: 40
+  response: |-
+    7AE100D62496503207F
+    7AE21F701159303F275
+- expected_values:
+    TAYCAN_HVBAT_KWH: 40.1
+  response: |-
+    7AE100D62496503227F
+    7AE216101158A03F575
+- expected_values:
+    TAYCAN_HVBAT_KWH: 40.15
+  response: |-
+    7AE100D624965032380
+    7AE219A01158803F575
+- expected_values:
+    TAYCAN_HVBAT_KWH: 40.2
+  response: |-
+    7AE100D62496503247F
+    7AE21EF01158103F775
+- expected_values:
     TAYCAN_HVBAT_KWH: 43.25
   response: |-
     7AE100D62496503617F
