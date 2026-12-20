@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.221801
 test_cases:
 - expected_values:
-    TAYCAN_HVBAT_VOLT: 737.1
-  response: 7ED056218011CCB
+    TAYCAN_HVBAT_VOLT: 724.1
+  response: 7ED056218011C49
 - expected_values:
     TAYCAN_HVBAT_VOLT: 768
   response: 7ED056218011E00
