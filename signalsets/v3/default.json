@@ -263,9 +263,13 @@
   "signals": [
     {"id": "TAYCAN_CHRGR_V_OUT", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "volts" }, "name": "HV charger output voltage"}
   ]},
-{ "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DD0"}, "freq": 1, "dbgfilter": { "from": 2026 },
+{ "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DD0"}, "freq": 1, "filter": { "to": 2024 },
   "signals": [
     {"id": "TAYCAN_CHRGR_SOC_DISP", "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "HV battery state of charge display"}
+  ]},
+{ "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DD0"}, "freq": 1, "filter": { "from": 2025 }, "dbgfilter": { "from": 2026 },
+  "signals": [
+    {"id": "TAYCAN_CHRGR_SOC_DISP_J12", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery state of charge display"}
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DD3"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
@@ -314,7 +318,7 @@
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260A"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_AAT_CABIN", "path": "Climate", "fmt": { "len": 8, "max": 77.5, "min": -50, "div": 2, "add": -50, "unit": "celsius" }, "name": "Outside temperature, from cabin sensor"}
+    {"id": "TAYCAN_AAT_CABIN", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Outside temperature, from cabin sensor"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260C"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2024], "from": 2026 },
   "signals": [

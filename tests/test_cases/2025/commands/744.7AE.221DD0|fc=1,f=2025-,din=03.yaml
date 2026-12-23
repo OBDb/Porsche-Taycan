@@ -1,11 +1,11 @@
-command_id: 744.7AE.221DD0|fc=1,din=03
+command_id: 744.7AE.221DD0|fc=1,f=2025-,din=03
 test_cases:
 - expected_values:
-    TAYCAN_CHRGR_SOC_DISP: 1
+    TAYCAN_CHRGR_SOC_DISP_J12: 54.1
   response: 7AE05621DD0021D
 - expected_values:
-    TAYCAN_CHRGR_SOC_DISP: 1
+    TAYCAN_CHRGR_SOC_DISP_J12: 65.7
   response: 7AE05621DD00291
 - expected_values:
-    TAYCAN_CHRGR_SOC_DISP: 1.5
+    TAYCAN_CHRGR_SOC_DISP_J12: 77
   response: 7AE05621DD00302
