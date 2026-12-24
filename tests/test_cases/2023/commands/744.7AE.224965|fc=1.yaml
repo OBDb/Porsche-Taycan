@@ -11,11 +11,6 @@ test_cases:
     7AE100D62496503207F
     7AE21F701159303F275
 - expected_values:
-    TAYCAN_HVBAT_KWH: 40.1
-  response: |-
-    7AE100D62496503227F
-    7AE216101158A03F575
-- expected_values:
     TAYCAN_HVBAT_KWH: 40.15
   response: |-
     7AE100D624965032380
@@ -31,15 +26,15 @@ test_cases:
     7AE100D62496503617F
     7AE21F101111E045B6C
 - expected_values:
+    TAYCAN_HVBAT_KWH: 53.7
+  response: |-
+    7AE100D624965043280
+    7AE2100010EF4051F71
+- expected_values:
     TAYCAN_HVBAT_KWH: 72.35
   response: |-
     7AE100D62496505A77F
     7AE21F101086D06E089
-- expected_values:
-    TAYCAN_HVBAT_KWH: 72.45
-  response: |-
-    7AE100D62496505A97F
-    7AE21F001084406E287
 - expected_values:
     TAYCAN_HVBAT_KWH: 72.6
   response: |-
