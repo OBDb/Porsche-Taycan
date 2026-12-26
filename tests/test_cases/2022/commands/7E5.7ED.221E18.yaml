@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TAYCAN_HVBAT_ISO_POS: 62660
   response: 7ED06621E18187A04
+- expected_values:
+    TAYCAN_HVBAT_ISO_POS: 191070
+  response: 7ED06621E184AA304
