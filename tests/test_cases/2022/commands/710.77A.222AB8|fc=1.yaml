@@ -21,6 +21,11 @@ test_cases:
     77A100B622AB8000006
     77A210F00000000AAAA
 - expected_values:
+    TAYCAN_HVBAT_E_CONTENT: 53.6
+  response: |-
+    77A100B622AB8000008
+    77A216000000000AAAA
+- expected_values:
     TAYCAN_HVBAT_E_CONTENT: 61.9
   response: |-
     77A100B622AB8000009
