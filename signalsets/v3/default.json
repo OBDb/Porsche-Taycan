@@ -144,6 +144,14 @@
   "signals": [
     {"id": "TAYCAN_STEER_ANGLE", "path": "Control", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "div": 1000, "sign": true, "unit": "radians" }, "name": "Steering wheel angle", "description": "Positive is rotated to the left, negative is rotated to the right."}
   ]},
+{ "hdr": "713", "rax": "77D", "dbg": true, "cmd": {"22": "2B2F"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_PEDAL_ABS", "path": "Control.Pedals", "fmt": { "len": 8, "max": 102, "mul": 2, "div": 5, "unit": "percent" }, "name": "Accelerator position, ABS"}
+  ]},
+{ "hdr": "713", "rax": "77D", "dbg": true, "cmd": {"22": "2BB8"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_GEAR_ABS_CODE", "path": "Drivetrain", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear selection code, ABS"}
+  ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "02BD"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "TAYCAN_ODO", "path": "Trips", "fmt": {"bix": 48, "len": 24, "max": 16777215, "nullmax": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
@@ -192,6 +200,14 @@
     {"id": "TAYCAN_PTC_HTR_I",        "path": "Climate.Heater", "fmt": {           "len": 8, "max": 63.74,             "div": 4,             "unit": "amps"    }, "name": "Heater current"},
     {"id": "TAYCAN_PTC_HTR_FLUID_T1", "path": "Climate.Heater", "fmt": {"bix": 64, "len": 8, "max": 205,   "min": -50,           "add": -50, "unit": "celsius" }, "name": "Heater fluid temperature #1"},
     {"id": "TAYCAN_PTC_HTR_FLUID_T2", "path": "Climate.Heater", "fmt": {"bix": 72, "len": 8, "max": 205,   "min": -50,           "add": -50, "unit": "celsius" }, "name": "Heater fluid temperature #2"}
+  ]},
+{ "hdr": "742", "rax": "7AC", "dbg": true, "cmd": {"22": "5133"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_AIR_R_LEVEL", "path": "Climate", "fmt": {"bix": 8, "len": 8, "max": 1.275, "div": 200, "unit": "scalar" }, "name": "Air intake level, right"}
+  ]},
+{ "hdr": "742", "rax": "7AC", "dbg": true, "cmd": {"22": "5134"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_AIR_L_LEVEL", "path": "Climate", "fmt": {"bix": 8, "len": 8, "max": 1.275, "div": 200, "unit": "scalar" }, "name": "Air intake level, left"}
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1507"}, "freq": 1, "dbgfilter": { "from": 2025 },
   "signals": [
@@ -439,6 +455,18 @@
   "signals": [
     {"id": "TAYCAN_ENG_TRQ_REQ_1", "path": "Drivetrain", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "newtonMeters" }, "name": "Driver torque requested #1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2C69"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_REAR_OUT_RPM", "path": "Drivetrain", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "rpm" }, "name": "Rear gearbox output speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2C6E"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_REAR_OIL_T", "path": "Drivetrain", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Rear gearbox oil temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2C77"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_REAR_IN_RPM", "path": "Drivetrain", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "rpm" }, "name": "Rear gearbox input speed"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "395E"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
     {"id": "TAYCAN_ENG_BRAKE_PUMP", "path": "Control", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Brake vacuum pump"}
@@ -446,6 +474,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3DF8"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
     {"id": "TAYCAN_ENG_MOTOR_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.5, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Electric motor RPM"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3E81"}, "freq": 15, "filter": { "years": [2022] },
+  "signals": [
+    {"id": "TAYCAN_REAR_MOT_TQ", "path": "Drivetrain", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Rear motor torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "4380"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [

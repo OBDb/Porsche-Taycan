@@ -1,0 +1,9 @@
+# Synthetic test vectors for 2022 Taycan.
+command_id: 713.77D.222BB8|f=2022
+test_cases:
+- expected_values:
+    TAYCAN_GEAR_ABS_CODE: 3
+  response: '77D04622BB803'
+- expected_values:
+    TAYCAN_GEAR_ABS_CODE: 128
+  response: '77D04622BB880'

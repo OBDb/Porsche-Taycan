@@ -1,0 +1,9 @@
+# Synthetic test vectors for 2022 Taycan.
+command_id: 7E0.7E8.222C6E|f=2022
+test_cases:
+- expected_values:
+    TAYCAN_REAR_OIL_T: -16
+  response: '7E804622C6E22'
+- expected_values:
+    TAYCAN_REAR_OIL_T: 78
+  response: '7E804622C6E80'

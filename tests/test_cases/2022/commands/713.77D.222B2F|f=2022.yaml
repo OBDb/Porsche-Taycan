@@ -1,0 +1,9 @@
+# Synthetic test vectors for 2022 Taycan.
+command_id: 713.77D.222B2F|f=2022
+test_cases:
+- expected_values:
+    TAYCAN_PEDAL_ABS: 40
+  response: '77D04622B2F64'
+- expected_values:
+    TAYCAN_PEDAL_ABS: 80
+  response: '77D04622B2FC8'
