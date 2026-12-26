@@ -43,7 +43,7 @@ test_cases:
 - expected_values:
     TAYCAN_TP_FR: 2.4
     TAYCAN_TP_SET_FR: 2.3
-    TAYCAN_TT_FR: 17
+    TAYCAN_TT_FR: 6
   response: |-
     775100C6218A022EEE4
-    77521052160395CFFAA
+    775210521602E5CFFAA
