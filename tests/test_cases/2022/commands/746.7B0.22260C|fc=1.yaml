@@ -1,23 +1,23 @@
 command_id: 746.7B0.22260C|fc=1
 test_cases:
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0
+    TAYCAN_FL_DEFL_T: 15.4
   response: 7B00562260C009A
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0
+    TAYCAN_FL_DEFL_T: 15.5
   response: 7B00562260C009B
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0
+    TAYCAN_FL_DEFL_T: 15.9
   response: 7B00562260C009F
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0
+    TAYCAN_FL_DEFL_T: 17.1
   response: 7B00562260C00AB
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0
+    TAYCAN_FL_DEFL_T: 24.3
   response: 7B00562260C00F3
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0.333
+    TAYCAN_FL_DEFL_T: 28.8
   response: 7B00562260C0120
 - expected_values:
-    TAYCAN_FL_DEFL_T: 0.333
+    TAYCAN_FL_DEFL_T: 31.9
   response: 7B00562260C013F
