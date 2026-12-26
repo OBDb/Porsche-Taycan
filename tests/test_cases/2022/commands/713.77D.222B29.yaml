@@ -7,5 +7,5 @@ test_cases:
     TAYCAN_STEER_ANGLE: -0.26
   response: 77D05622B29FEFC
 - expected_values:
-    TAYCAN_STEER_ANGLE: -0.216
-  response: 77D05622B29FF28
+    TAYCAN_STEER_ANGLE: -0.237
+  response: 77D05622B29FF13
