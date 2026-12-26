@@ -14,14 +14,14 @@ test_cases:
     TAYCAN_ODO: 47513
   response: |-
     77E100D6202BD006B29
-    77E21194C4800B99900
-- expected_values:
-    TAYCAN_ODO: 47513
-  response: |-
-    77E100D6202BD006B29
     77E21198D4800B99900
 - expected_values:
     TAYCAN_ODO: 47513
   response: |-
     77E100D6202BD006B29
     77E2119EC4800B99900
+- expected_values:
+    TAYCAN_ODO: 47534
+  response: |-
+    77E100D6202BD006B30
+    77E21754C4A00B9AE00

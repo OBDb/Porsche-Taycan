@@ -4,8 +4,11 @@ test_cases:
     TAYCAN_EM_TORQ_2: 0
   response: '7E8056211540000'
 - expected_values:
-    TAYCAN_EM_TORQ_2: 1000
+    TAYCAN_EM_TORQ_2: null
   response: 7E8056211547FFF
+- expected_values:
+    TAYCAN_EM_TORQ_2: -72.5
+  response: 7E805621154F6F0
 - expected_values:
     TAYCAN_EM_TORQ_2: -5.5
   response: 7E805621154FF50

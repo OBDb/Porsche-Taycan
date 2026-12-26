@@ -1,8 +1,8 @@
 command_id: 744.7AE.221DA7|fc=1,din=03
 test_cases:
 - expected_values:
-    TAYCAN_CHRGR_V_OUT: 0
+    TAYCAN_AC_CHARGING: NOT_CHARGING
   response: 7AE05621DA70004
 - expected_values:
-    TAYCAN_CHRGR_V_OUT: 0
+    TAYCAN_AC_CHARGING: NOT_CHARGING
   response: 7AE05621DA70018

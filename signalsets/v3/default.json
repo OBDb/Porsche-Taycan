@@ -261,7 +261,13 @@
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DA7"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_CHRGR_V_OUT", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "volts" }, "name": "HV charger output voltage"}
+    {"id": "TAYCAN_AC_CHARGING", "path": "Battery", "name": "AC charging", "suggestedMetric": "isCharging", "fmt": {"len": 8, "map": {
+          "0": { "description": "Not charging", "value": "NOT_CHARGING" },
+          "1": { "description": "Charging",     "value": "CHARGING" },
+          "2": { "description": "Charging",     "value": "CHARGING" },
+          "3": { "description": "Charging",     "value": "CHARGING" }
+        }}
+    }
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DD0"}, "freq": 1, "filter": { "to": 2024 },
   "signals": [
@@ -273,7 +279,7 @@
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "cmd": {"22": "1DD3"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_CHRGR_CHG_PWR_MAX", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maximum charge power"}
+    {"id": "TAYCAN_CHRGR_CHG_PWR_MAX", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "watts" }, "name": "Maximum charge power"}
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "cmd": {"22": "1DDA"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2024], "from": 2026 },
   "signals": [
@@ -318,11 +324,11 @@
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260A"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_AAT_CABIN", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Outside temperature, from cabin sensor"}
+    {"id": "TAYCAN_AAT_CABIN", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Cabin air temperature"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260C"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2024], "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_FL_DEFL_T", "path": "Climate", "fmt": { "len": 8, "max": 84.915, "mul": 0.333, "unit": "celsius" }, "name": "Temperature, front left deflector"}
+    {"id": "TAYCAN_FL_DEFL_T", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Temperature, front left deflector"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260D"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2024], "from": 2026 },
   "signals": [
@@ -391,15 +397,15 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1153"}, "freq": 10.25, "dbgfilter": { "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_EM_TORQ_1", "path": "Engine", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Elector motor 1 torque"}
+    {"id": "TAYCAN_EM_TORQ_1", "path": "Engine", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 32, "sign": true, "nullmax": 1000, "unit": "newtonMeters" }, "name": "Elector motor 1 torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1154"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_EM_TORQ_2", "path": "Engine", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Elector motor 2 torque"}
+    {"id": "TAYCAN_EM_TORQ_2", "path": "Engine", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 32, "sign": true, "nullmax": 1000, "unit": "newtonMeters" }, "name": "Elector motor 2 torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1155"}, "freq": 1, "dbgfilter": { "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1155"}, "freq": 1,
   "signals": [
-    {"id": "TAYCAN_EM_TORQ_3", "path": "Engine", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Elector motor 3 torque"}
+    {"id": "TAYCAN_EM_TORQ_3", "path": "Engine", "fmt": { "len": 16, "max": 1000, "min": -1000, "div": 32, "sign": true, "nullmax": 1000, "unit": "newtonMeters" }, "name": "Elector motor 3 torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1156"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [
@@ -479,7 +485,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "cmd": {"22": "1802"}, "freq": 0.25, "dbgfilter": { "from": 2026 },
   "signals": [
-    {"id": "TAYCAN_BMS_I", "path": "Battery", "fmt": { "len": 16, "max": 166269, "min": -1500, "mul": 2.56, "add": -1500, "nullmin": -1500, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
+    {"id": "TAYCAN_BMS_I", "path": "Battery", "fmt": { "len": 24, "max": 166272, "min": -1500, "div": 100, "add": -1500, "nullmin": -1500, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "180A"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
@@ -1364,6 +1370,10 @@
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "5200"}, "freq": 3600, "dbgfilter": { "from": 2026 },
   "signals": [
     {"id": "TAYCAN_LAUNCH", "path": "Stats", "fmt": { "len": 32, "max": 1000000, "unit": "scalar" }, "name": "Launch control count", "description": "How many times you've initiated launch control on the car."}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "7448"}, "freq": 5,
+  "signals": [
+    {"id": "TAYCAN_HVBAT_MODE", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "HV battery mode"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "cmd": {"22": "80EC"}, "freq": 1, "dbgfilter": { "from": 2026 },
   "signals": [

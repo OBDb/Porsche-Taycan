@@ -1,16 +1,16 @@
 command_id: 7E5.7ED.221802|din=03
 test_cases:
 - expected_values:
-    TAYCAN_BMS_I: -611.68
+    TAYCAN_BMS_I: -609.91
   response: 7ED06621802015BB1
 - expected_values:
-    TAYCAN_BMS_I: -191.84
+    TAYCAN_BMS_I: -189.78
   response: 7ED0662180201FFCE
 - expected_values:
-    TAYCAN_BMS_I: -189.28
+    TAYCAN_BMS_I: -188.99
   response: 7ED0662180202001D
 - expected_values:
-    TAYCAN_BMS_I: -51.04
+    TAYCAN_BMS_I: -48.49
   response: 7ED066218020236FF
 - expected_values:
     TAYCAN_BMS_I: -48.48
