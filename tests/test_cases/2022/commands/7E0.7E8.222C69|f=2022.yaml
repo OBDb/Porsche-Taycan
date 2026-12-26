@@ -1,0 +1,9 @@
+# Synthetic test vectors for 2022 Taycan.
+command_id: 7E0.7E8.222C69|f=2022
+test_cases:
+- expected_values:
+    TAYCAN_REAR_OUT_RPM: 1234
+  response: '7E805622C6904D2'
+- expected_values:
+    TAYCAN_REAR_OUT_RPM: -1234
+  response: '7E805622C69FB2E'

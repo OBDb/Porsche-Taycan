@@ -1,0 +1,9 @@
+# Synthetic test vectors for 2022 Taycan.
+command_id: 7E0.7E8.223E81|f=2022
+test_cases:
+- expected_values:
+    TAYCAN_REAR_MOT_TQ: 123.4
+  response: '7E805623E8104D2'
+- expected_values:
+    TAYCAN_REAR_MOT_TQ: -123.4
+  response: '7E805623E81FB2E'
