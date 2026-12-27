@@ -1,0 +1,5 @@
+command_id: 713.77D.222B2F
+test_cases:
+- expected_values:
+    TAYCAN_PEDAL_ABS: 0
+  response: 77D05622B2F0000

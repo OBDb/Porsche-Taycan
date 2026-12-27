@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.223E81
+test_cases:
+- expected_values:
+    TAYCAN_REAR_MOT_TQ: 0
+  response: 7E805623E810000

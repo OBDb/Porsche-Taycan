@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222C77
+test_cases:
+- expected_values:
+    TAYCAN_REAR_IN_RPM: 0
+  response: 7E805622C770000
