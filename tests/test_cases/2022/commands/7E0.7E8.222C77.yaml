@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TAYCAN_REAR_IN_RPM: 0
   response: 7E805622C770000
+- expected_values:
+    TAYCAN_REAR_IN_RPM: 5631
+  response: 7E805622C7715FF
+- expected_values:
+    TAYCAN_REAR_IN_RPM: -234
+  response: 7E805622C77FF16

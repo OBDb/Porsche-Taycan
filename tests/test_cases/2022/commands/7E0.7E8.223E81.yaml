@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     TAYCAN_REAR_MOT_TQ: 0
   response: 7E805623E810000
+- expected_values:
+    TAYCAN_REAR_MOT_TQ: 25.5
+  response: 7E805623E8100FF
+- expected_values:
+    TAYCAN_REAR_MOT_TQ: -13.5
+  response: 7E805623E81FF79
