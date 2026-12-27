@@ -35,3 +35,8 @@ test_cases:
   response: |-
     77D1009622B210C0D0C
     77D2128FFFE00000000
+- expected_values:
+    TAYCAN_BRAKE_P: 6.25778
+  response: |-
+    77D1009622B210C730C
+    77D21ADFFFE00000000

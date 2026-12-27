@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222C6E
+test_cases:
+- expected_values:
+    TAYCAN_REAR_OIL_T: 23
+  response: 7E804622C6E49

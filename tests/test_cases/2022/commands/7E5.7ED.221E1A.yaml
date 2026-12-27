@@ -10,5 +10,8 @@ test_cases:
     TAYCAN_HVBAT_ISO_NEG: 45160
   response: 7ED06621E1A11A404
 - expected_values:
+    TAYCAN_HVBAT_ISO_NEG: 58710
+  response: 7ED06621E1A16EF04
+- expected_values:
     TAYCAN_HVBAT_ISO_NEG: 172500
   response: 7ED06621E1A436204
