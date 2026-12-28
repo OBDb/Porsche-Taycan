@@ -431,6 +431,8 @@ unsupported_commands_by_ecu:
   "767":
   - 767.7D1.220838
   - 767.7D1.22295A
+  "7DF":
+  - 7DF.0104
   "7E0":
   - 7E0.0104:LOAD_PCT
   - 7E0.0105:ECT

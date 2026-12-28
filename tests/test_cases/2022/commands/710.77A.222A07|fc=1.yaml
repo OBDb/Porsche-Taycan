@@ -1,14 +1,14 @@
 command_id: 710.77A.222A07|fc=1
 test_cases:
 - expected_values:
-    TAYCAN_BAT_V_2A07: 13.288
-  response: 77A05622A072448
+    TAYCAN_BAT_V_2A07: 13.088
+  response: 77A05622A072380
 - expected_values:
-    TAYCAN_BAT_V_2A07: 13.467
-  response: 77A05622A0724FB
+    TAYCAN_BAT_V_2A07: 13.215
+  response: 77A05622A0723FF
 - expected_values:
-    TAYCAN_BAT_V_2A07: 13.474
-  response: 77A05622A072502
+    TAYCAN_BAT_V_2A07: 13.216
+  response: 77A05622A072400
 - expected_values:
-    TAYCAN_BAT_V_2A07: 14.405
-  response: 77A05622A0728A5
+    TAYCAN_BAT_V_2A07: 14.506
+  response: 77A05622A07290A
