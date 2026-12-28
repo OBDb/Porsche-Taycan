@@ -1,0 +1,11 @@
+name: Suggestions
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  suggest:
+    uses: OBDb/vscode-obdb/.github/workflows/suggestions.yml@main
