@@ -1,8 +1,8 @@
 command_id: 7E5.7ED.225173|din=03
 test_cases:
 - expected_values:
-    TAYCAN_BMS_V_DCHG_PRED_MIN: 550
-  response: 7ED05625173157C
+    TAYCAN_BMS_V_DCHG_PRED_MIN: 547
+  response: 7ED05625173155E
 - expected_values:
     TAYCAN_BMS_V_DCHG_PRED_MIN: 563
   response: 7ED0562517315FE
